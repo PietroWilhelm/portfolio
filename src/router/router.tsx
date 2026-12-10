@@ -3,7 +3,7 @@ import App from '../App'
 import {  ErrorPage } from '../screens/Error/ErrorPage'
 import { NotFound } from '../screens/NotFound/NotFound'
 import { Projetos } from '../screens/Projetos/Projetos'
-import { Home } from '../screens/Home/Home'
+import  {Home}  from '../screens/Home/Home'
 import { Sobre } from '../screens/Sobre/Sobre'
 
 
