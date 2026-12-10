@@ -4,13 +4,13 @@ import { Footer } from './components/footer/footer'
 
 function App() {
   return (
-    <>
+     <div className="flex min-h-screen flex-col">
       <Header />
-      <main>
+      <main className="flex-1">
         <Outlet />
       </main>
-      <Footer/>
-    </>
+      <Footer />
+    </div>
   )
 }
 

@@ -1,3 +1,27 @@
 @import "tailwindcss";
 
+@theme {
+    /* cores tema do projeto: Inspiração em Resident Evil */
+    -- color-fundo: #15110e;
+    --color-superficie: #1e1914;
+    --color-texto: #ebe1d1;
+    --color-texto-suave: #a39683;
+    --color-acento: #a8321f;
+    --color-acento-texto: #e2674f;
+
+    /* fontes: --font-nome gera font-nome */
+    --font-titulo: "Special Elite", monospace;
+    --font-corpo: "Inter", sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-fundo text-texto font-corpo
+    }
+
+    h1,h2,h3 {
+        @apply font-titulo
+    }
+}
+
 :root {scroll-behavior: smooth;}

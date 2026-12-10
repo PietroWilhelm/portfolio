@@ -1,27 +1,32 @@
 export const Footer = () => {
-    return (
-        
+  const ano = new Date().getFullYear()
 
-<footer className="bg-neutral-primary-soft rounded-base shadow-xs border border-default m-4">
-    <div className="w-full mx-auto max-w-screen-xl p-4 md:flex md:items-center md:justify-between">
-      <span className="text-sm text-body sm:text-center">© 2026 <a href="https://flowbite.com/" className="hover:underline">Flowbite™</a>. All Rights Reserved.
-    </span>
-    <ul className="flex flex-wrap items-center mt-3 text-sm font-medium text-body sm:mt-0">
-        <li>
-            <a href="#" className="hover:underline me-4 md:me-6">About</a>
-        </li>
-        <li>
-            <a href="#" className="hover:underline me-4 md:me-6">Privacy Policy</a>
-        </li>
-        <li>
-            <a href="#" className="hover:underline me-4 md:me-6">Licensing</a>
-        </li>
-        <li>
-            <a href="#" className="hover:underline">Contact</a>
-        </li>
-    </ul>
-    </div>
-</footer>
+  return (
+    <footer className="border-t border-texto-suave/20 bg-superficie">
+      <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 p-6 sm:flex-row">
+        <p className="text-sm text-texto-suave">
+          © {ano} Portifólio. Todos direitos reservados.
+        </p>
 
-    )
+        <nav aria-label="Redes sociais" className="flex gap-4 text-sm">
+          <a
+            href="https://github.com/PietroWilhelm"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-acento-texto hover:underline"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/pietrowilhelm/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-acento-texto hover:underline"
+          >
+            LinkedIn
+          </a>
+        </nav>
+      </div>
+    </footer>
+  )
 }
